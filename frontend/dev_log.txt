@@ -1,0 +1,32 @@
+
+> frontend@0.1.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.5.15 (Turbopack)
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.1.34:3001
+
+ ✓ Starting...
+ ✓ Ready in 825ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1504ms
+ GET / 200 in 1748ms
+ ✓ Compiled /citizen in 250ms
+ GET /citizen 200 in 314ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 688ms
+ GET /dashboard 200 in 780ms
+ ✓ Compiled /officer in 364ms
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET /officer 200 in 509ms
+ ✓ Compiled /worker in 168ms
+ GET /worker 200 in 221ms
+ ✓ Compiled /login in 143ms
+ GET /login 200 in 178ms
